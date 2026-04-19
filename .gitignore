@@ -1,0 +1,4 @@
+idsync.db
+idsync.db-shm
+idsync.db-wal
+__pycache__/
